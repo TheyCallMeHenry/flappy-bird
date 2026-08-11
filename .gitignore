@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Server files (not needed for static hosting)
+server.py
+start_server.bat
+start_tunnel.bat
+LAUNCH.bat
+
+# OS
+.DS_Store
+Thumbs.db
